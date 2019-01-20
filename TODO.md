@@ -1,1 +1,0 @@
-* Migrate doppler prediction algorithm to Skyfield: https://rhodesmill.org/skyfield/earth-satellites.html
